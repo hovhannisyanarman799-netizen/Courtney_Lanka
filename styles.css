@@ -16,3 +16,23 @@
     --paragraph_small: 18px;
     --button-text: 16px;
 }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+button, a {
+    cursor: pointer;
+}
+
+body {
+    padding-inline: clamp(20px, 5vw, 200px);
+}
+
+.container {
+  width: 100%;
+  max-width: 1515px;
+  margin-inline: auto;
+}
