@@ -1,0 +1,17 @@
+:root {
+    --primary-blue: #16205F;
+    --orange-gradient: linear-gradient(#FF9900, #F2CB00);
+    --yellow: #FFF856;
+    --light-gray: #F9F9F9;
+    --white: #FFFFFF;
+    --shadow-blur: 32px;
+    --shadow-opacity: 12%;
+    --shadow-X: 0px;
+    --shadow-Y: 4px;
+    --heading-1: 64px;
+    --heading-2: 46px;
+    --heading-3: 28px;
+    --heading-4: 22px;
+    --paragraph-big: 24px;
+    --paragraph_small: 18px;
+}
