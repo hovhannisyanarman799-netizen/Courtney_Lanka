@@ -253,3 +253,33 @@ header {
     font-weight: 400;
     font-size: var(--paragraph_small);
 }
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: clamp(100px, 2vw, 180px);
+    align-items: baseline;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 17px;
+}
+
+.step-title {
+    display: flex;
+    gap: 15px;
+    align-items: baseline;
+    font-weight: 600;
+    color: var(--primary-blue);
+}
+
+.step-title h2 {
+    font-size: var(--heading-2);
+}
+
+.step-title h3 {
+    font-size: var(--heading-3);
+}
