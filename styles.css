@@ -3,17 +3,16 @@
     --orange-gradient: linear-gradient(90deg, #FF9900, #F2CB00);
     --yellow: #FFF856;
     --light-gray: #F9F9F9;
-    --white: #FFFFFF;
     --shadow-blur: 32px;
     --shadow-opacity: 12%;
     --shadow-X: 0px;
     --shadow-Y: 4px;
-    --heading-1: clamp(24px, 3vw, 64px);
-    --heading-2: 46px;
+    --heading-1: clamp(26px, 3vw, 64px);
+    --heading-2: clamp(36px, 3vw, 46px);
     --heading-3: clamp(20px, 2.5vw, 28px);
     --heading-4: 22px;
     --paragraph-big: clamp(14px, 1.25vw, 24px);
-    --paragraph_small: clamp(12px, 0.9375vw, 18px);
+    --paragraph_small: clamp(14px, 1.25vw, 18px);
     --button-text: clamp(12px, 0.8vw, 16px);
 }
 
@@ -214,4 +213,43 @@ header {
     font-weight: 400;
     font-size: var(--paragraph-big);
     color: var(--primary-blue);
+}
+
+.start-section {
+    background-image: var(--orange-gradient);
+}
+
+.start {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 42px;
+    padding-block: 85px;
+}
+
+.head {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(14px, 1.5vw, 18px);
+    align-items: center;
+}
+
+.head h4 {
+    font-size: var(--heading-4);
+    font-weight: 600;
+    color: white;
+}
+
+.head h2 {
+    font-weight: 600;
+    font-size: var(--heading-2);
+    color: var(--primary-blue);
+}
+
+.head p {
+    text-align: center;
+    color: var(--primary-blue);
+    max-width: 450px;
+    font-weight: 400;
+    font-size: var(--paragraph_small);
 }
