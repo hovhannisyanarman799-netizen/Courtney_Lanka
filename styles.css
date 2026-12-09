@@ -1,6 +1,6 @@
 :root {
     --primary-blue: #16205F;
-    --orange-gradient: linear-gradient(#FF9900, #F2CB00);
+    --orange-gradient: linear-gradient(90deg, #FF9900, #F2CB00);
     --yellow: #FFF856;
     --light-gray: #F9F9F9;
     --white: #FFFFFF;
@@ -8,19 +8,20 @@
     --shadow-opacity: 12%;
     --shadow-X: 0px;
     --shadow-Y: 4px;
-    --heading-1: 64px;
+    --heading-1: clamp(24px, 3vw, 64px);
     --heading-2: 46px;
     --heading-3: 28px;
     --heading-4: 22px;
-    --paragraph-big: 24px;
-    --paragraph_small: clamp(16px, 0.9375vw, 18px);
-    --button-text: 16px;
+    --paragraph-big: clamp(16px, 1.25vw, 24px);
+    --paragraph_small: clamp(14px, 0.9375vw, 18px);
+    --button-text: clamp(12px, 0.8vw, 16px);
 }
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Poppins;
 }
 
 button, a {
@@ -61,7 +62,6 @@ header {
 .navigation a {
     text-decoration: none;
     color: var(--primary-blue);
-    font-family: Poppins;
     font-weight: 400;
     font-size: var(--paragraph_small);
 }
@@ -71,7 +71,6 @@ header {
     display: flex;
     align-items: center;
     gap: 3px;
-    font-family: Poppins;
     font-size: var(--paragraph_small);
     font-weight: 400;
     color: var(--primary-blue);
@@ -106,7 +105,6 @@ header {
 .header-end a {
     text-decoration: none;
     color: var(--primary-blue);
-    font-family: Poppins;
     font-size: var(--paragraph_small);
 }
 
@@ -118,4 +116,60 @@ header {
     border: 3px solid var(--primary-blue);
     border-radius: 8px;
     padding: 5px 25px;
+}
+
+.hero {
+    padding-block: 40px 100px;
+    position: relative;
+}
+
+.hero .img{
+    aspect-ratio: 4096/2732;
+    width: clamp(412px, 60vw, 999px);
+    background-image: url(images/hero.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-radius: 0 20px 0 100px;
+    justify-self: flex-end;
+}
+
+.hero .info {
+    position: absolute;
+    top: clamp(40px, 6vw, 70px);
+    background-color: white;
+    border-radius: 0 100px 0 0;
+    aspect-ratio: 730/584;
+    width: clamp(375px, 38vw, 730px);
+    padding-block: clamp(20px, 2.3vw, 45px);
+    padding-inline: 10px clamp(35px, 5.2vw, 100px);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.hero .info h1 {
+    color: var(--primary-blue);
+    font-weight: 600;
+    font-size: var(--heading-1);
+}
+
+.hero .info p {
+    font-weight: 400;
+    font-size: var(--paragraph-big);
+    color: var(--primary-blue);
+}
+
+.hero .info button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: none;
+    border-radius: 8px;
+    padding-block: clamp(7px, 0.8vw, 15px);
+    color: white;
+    background-image: var(--orange-gradient);
+    max-width: clamp(150px, 10.5vw, 200px);
+    font-weight: 600;
+    font-size: var(--button-text);
 }
