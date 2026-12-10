@@ -126,6 +126,42 @@ header {
     display: none;
 }
 
+.open-menu {
+    display: none;
+    position: fixed;
+    right: -100%;
+    top: 0;
+    height: 100dvh;
+    width: 100%;
+    transition: 0.3s;
+    z-index: 100;
+    background-color: white;
+    padding-block: 100px;
+}
+
+.open-menu .X {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    background: none;
+    border: none;
+}
+
+.open-menu-nav{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 35px;
+}
+
+
+.open-menu-nav a, .open-menu-nav details summary{
+    font-size: clamp(30px, 7vw, 48px);
+}
+
+.open-menu-nav details[open] summary .summary {
+    top: clamp(40px, 7vw, 80px);
+}
 
 .hero {
     padding-block: 40px clamp(50px, 5.2vw, 100px);
@@ -168,7 +204,7 @@ header {
     color: var(--primary-blue);
 }
 
-.hero .info button {
+.build-team {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -390,6 +426,12 @@ footer a, p, li {
         align-items: center;
         border: none;
         background: none;
+    }  
+
+    .open-menu {
+        display: flex;
+        flex-direction: column;
+        gap: 70px;
     }
 
     .open-menu-btn svg {
@@ -397,7 +439,7 @@ footer a, p, li {
         width: 50px;
     }
 
-    .navigation, .header-end {
+    .main-nav, .header-end {
         display: none;
     }
 
@@ -447,5 +489,4 @@ footer a, p, li {
     .steps, .links {
         grid-template-columns: 1fr;
     }
-
 }
