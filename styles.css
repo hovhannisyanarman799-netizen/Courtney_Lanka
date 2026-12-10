@@ -93,6 +93,11 @@ header {
     display: block;
     position: absolute;
     top: 25px;
+    background-color: white;
+    border-radius: 5px;
+    z-index: 10;
+    width: 100%;
+    padding: 5px;
 }
 
 .header-end {
@@ -217,6 +222,7 @@ header {
 
 .start-section {
     background-image: var(--orange-gradient);
+    margin-bottom: clamp(40px, 5vw, 75px);
 }
 
 .start {
@@ -282,4 +288,84 @@ header {
 
 .step-title h3 {
     font-size: var(--heading-3);
+}
+
+.main-footer {
+    border-top: 1px solid #C4C4C4;
+    border-bottom: 1px solid #C4C4C4;
+    padding-block: 33px;
+}
+
+
+.links {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 30px;
+}
+
+footer .about {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+footer .about, .other {
+    flex: 1;
+}
+
+footer a, p, li {
+    font-weight: 400;
+    font-size: var(--paragraph_small);
+    color: var(--primary-blue);
+    text-decoration: none;
+}
+
+.information {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.information svg {
+    flex-shrink: 0;
+}
+
+.other {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.other h4 {
+    font-weight: 600;
+    font-size: var(--heading-4);
+    color: var(--primary-blue);
+}
+
+.other ul {
+    list-style: none;
+}
+
+.other li {
+    margin-bottom: 30px;
+}
+
+.follow-us {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.follow-us .icons {
+    display: flex;
+    gap: 23px;
+}
+
+.copyright {
+    padding-block: 30px;
+}
+
+
+@media (width < 991px) {
+    
 }
